@@ -1,0 +1,5 @@
+#!/bin/sh
+# Boot guard (lives at /usr/local/etc/rc.local on the NAS, mode 755):
+# re-create the libescpr.so.1 SONAME symlink at every boot if it goes missing.
+# Idempotent.
+ln -sf /usr/lib/printer-driver-escpr/libescpr.so.1.0.0 /usr/lib/printer-driver-escpr/libescpr.so.1
